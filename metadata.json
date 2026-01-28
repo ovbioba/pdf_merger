@@ -1,0 +1,5 @@
+{
+  "name": "PDFusion AI",
+  "description": "A professional-grade PDF merger that uses client-side processing for privacy and Gemini AI to suggest smart document titles based on your file contents.",
+  "requestFramePermissions": []
+}
